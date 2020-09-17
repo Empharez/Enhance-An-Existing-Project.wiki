@@ -33,5 +33,5 @@
 
 ## Overall Performance
 
-![over all performance](https://github.com/Empharez/Enhance-An-Existing-Project/blob/master/Performance_Audit_Images/performance.jpg)
+![](https://github.com/Empharez/Enhance-An-Existing-Project/blob/master/Performance_Audit_Images/overall_perform.jpg)
 
