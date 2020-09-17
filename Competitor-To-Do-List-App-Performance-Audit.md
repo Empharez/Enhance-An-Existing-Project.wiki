@@ -53,4 +53,4 @@
 * Does not have a <meta name="viewport"> tag with width or initial-scale. No `<meta name="viewport">` tag found
 * Includes front-end JavaScript libraries with known security vulnerabilities. Some third-party scripts may contain known security vulnerabilities that are easily identified and exploited by attackers. Library-Version - jQuery@2.2.4 / Vulnerability Count - 2.
 * Document doesn't use legible font sizesText is illegible because there's no viewport meta tag optimized for mobile screens.
-* Page load is not fast enough on mobile networksYour page loads too slowly and is not interactive within 10 seconds. Look at the opportunities and diagnostics in the "Performance" section to learn how to improve. Interactive at 11.9 s
+* Page load is not fast enough on mobile networks. Your page loads too slowly and is not interactive within 10 seconds. Interactive at 11.9 s
