@@ -35,3 +35,13 @@
 
 ![](https://github.com/Empharez/Enhance-An-Existing-Project/blob/master/Performance_Audit_Images/overall_perform.jpg)
 
+# IMPROVEMENT THAT SHOULD BE MADE:
+* Minifying JavaScript files can reduce payload sizes and script parse time. 
+* Remove unused JavaScript to reduce bytes consumed by network activity
+* A long cache lifetime can speed up repeat visits to your page.
+* Avoid chaining critical requests 10 chains found
+* Form elements do not have associated labels
+* Does not have a <meta name="viewport"> tag with width or initial-scaleNo `<meta name="viewport">` tag found
+* Document doesn't use legible font sizesText is illegible because there's no viewport meta tag optimized for mobile screens.
+* Document does not have a meta description
+* Current page does not respond with a 200 when offline
