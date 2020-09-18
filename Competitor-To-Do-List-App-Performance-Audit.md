@@ -33,9 +33,8 @@
 
 ![](https://github.com/Empharez/Enhance-An-Existing-Project/blob/master/Performance_Audit_Images/comp_completed_task.jpg)
 
-### Marking multiple tasks as complete: 5.43s
-
-![](https://github.com/Empharez/Enhance-An-Existing-Project/blob/master/Performance_Audit_Images/comp_multi_completed.jpg)
+### Marking all tasks as complete:
+* FUNCTIONALITY NOT AVAILABLE
 
 # OVERALL PERFORMANCE
 
