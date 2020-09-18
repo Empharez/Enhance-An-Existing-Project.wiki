@@ -2,7 +2,7 @@
 
 ## Table of Content
 1. [Introduction](https://github.com/Empharez/Enhance-An-Existing-Project/wiki/Introduction)
-2. How to set-up the application
+2. [How to set-up and use the application](https://github.com/Empharez/Enhance-An-Existing-Project/wiki/How-to-Set-up-and-Use-The-Application)
 3. How it works (technically)
 4. Bug fixes
 5. Code Tests
