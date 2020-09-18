@@ -11,8 +11,9 @@
 
 1. To add a new task, click on the text field, type in the task, and click **ENTER** to add to the list.
 1. Double click on an existing task to edit.
-1. Click to mark task as complete or change status to active.
-1. Click on the toggle to mark all tasks as complete or change status back to active.
+1. Click to mark the task as complete or change the status to active.
+1. Click on the toggle to mark all tasks as complete or change the status back to active.
 1. Click to remove a task.
 1. Shows the number of tasks that yet to be completed.
-1. Filter buttons lets you change view to display all tasks or only active or completed tasks.
+1. Filter buttons help you change the view to display all tasks or only active or completed tasks.
+1. Clears all completed tasks
