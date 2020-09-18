@@ -1,7 +1,7 @@
 # Welcome to the To-do List App Technical Documentation!
 
 ## Table of Content
-1. Introduction
+1. [Introduction](https://github.com/Empharez/Enhance-An-Existing-Project/wiki/Introduction)
 2. How to use
 3. How it works (technically)
 4. Bug fixes
