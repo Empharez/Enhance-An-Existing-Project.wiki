@@ -1,4 +1,4 @@
-Welcome to the To-do List App Technical Documentation!
+# Welcome to the To-do List App Technical Documentation!
 
 ## Table of Content
 1. Introduction
@@ -6,6 +6,6 @@ Welcome to the To-do List App Technical Documentation!
 3. How it works (technically)
 4. Bug fixes
 5. Code Tests
-6. [Our To do List App Performance](https://github.com/Empharez/Enhance-An-Existing-Project/wiki/Our-To-do-List-App-Performance)
-7. [Competitor To Do List App Performance Audit](https://github.com/Empharez/Enhance-An-Existing-Project/wiki/Competitor-To-Do-List-App-Performance-Audit)
+6. [Our To-Do List App Performance](https://github.com/Empharez/Enhance-An-Existing-Project/wiki/Our-To-do-List-App-Performance)
+7. [Competitor To-Do List App Performance Audit](https://github.com/Empharez/Enhance-An-Existing-Project/wiki/Competitor-To-Do-List-App-Performance-Audit)
 8. [Comparison Audit](https://github.com/Empharez/Enhance-An-Existing-Project/wiki/Comparison-Audit)
