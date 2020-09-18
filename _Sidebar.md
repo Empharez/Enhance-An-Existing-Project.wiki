@@ -1,5 +1,5 @@
 1. [Introduction](https://github.com/Empharez/Enhance-An-Existing-Project/wiki/Introduction)
-1. How to set-up the application
+1. [How to set-up and use the application](https://github.com/Empharez/Enhance-An-Existing-Project/wiki/How-to-Set-up-and-Use-The-Application)
 1. How it works (technically)
 1. Bug fixes
 1. Code Tests
