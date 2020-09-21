@@ -37,11 +37,11 @@
 
 # IMPROVEMENT THAT SHOULD BE MADE:
 * Minifying JavaScript files can reduce payload sizes and script parse time. 
-* Remove unused JavaScript to reduce bytes consumed by network activity
+* Remove unused JavaScript to reduce bytes consumed by network activity.
 * A long cache lifetime can speed up repeat visits to your page.
-* Avoid chaining critical requests 10 chains found
-* Form elements do not have associated labels
-* Does not have a <meta name="viewport"> tag with width or initial-scaleNo `<meta name="viewport">` tag found
-* Document doesn't use legible font sizesText is illegible because there's no viewport meta tag optimized for mobile screens.
-* Document does not have a meta description
-* Current page does not respond with a 200 when offline
+* Avoid chaining critical requests. 10 chains found.
+* Form elements do not have associated labels.
+* Does not have a <meta name="viewport"> tag with width or initial-scale. No `<meta name="viewport">` tag found.
+* Document doesn't use legible font sizes. Text is illegible because there's no viewport meta tag optimized for mobile screens.
+* Document does not have a meta description.
+* Current page does not respond with a 200 when offline.
