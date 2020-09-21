@@ -43,13 +43,13 @@
 ## IMPROVEMENT THAT SHOULD BE MADE:
 * Background and foreground colors do not have a sufficient contrast ratio.
 * Names and labels. These are opportunities to improve the semantics of the controls in your application. This may enhance the experience for users of assistive technology, like a screen reader.
-* <frame> or <iframe> elements do not have a title
-* Image elements do not have [alt] attributes
-* Form elements do not have associated labels
-* Heading elements are not in a sequentially-descending order
-* <html> element does not have a [lang] attribute
-* Displays images with inappropriate size
-* Does not have a <meta name="viewport"> tag with width or initial-scale. No `<meta name="viewport">` tag found
+* <frame> or <iframe> elements do not have a title.
+* Image elements do not have [alt] attributes.
+* Form elements do not have associated labels.
+* Heading elements are not in a sequentially-descending order.
+* <html> element does not have a [lang] attribute.
+* Displays images with inappropriate size.
+* Does not have a <meta name="viewport"> tag with width or initial-scale. No `<meta name="viewport">` tag found.
 * Includes front-end JavaScript libraries with known security vulnerabilities. Some third-party scripts may contain known security vulnerabilities that are easily identified and exploited by attackers. Library-Version - jQuery@2.2.4 / Vulnerability Count - 2.
-* Document doesn't use legible font sizesText is illegible because there's no viewport meta tag optimized for mobile screens.
+* Document doesn't use legible font sizes. Text is illegible because there's no viewport meta tag optimized for mobile screens.
 * Page load is not fast enough on mobile networks. Your page loads too slowly and is not interactive within 10 seconds. Interactive at 11.9 s
