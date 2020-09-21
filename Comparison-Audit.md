@@ -2,7 +2,7 @@
 
 ## OUR TODO LIST APP
 ### PROs:
-* fasting loading time
+* fast loading time
 * less memory usage
 * esthetic design
 * clean and readable code
@@ -26,4 +26,4 @@
 * High memory usage
 * Lots of inline CSS styling
 * Code isn't well organized
-* Long loadig time
+* Long loading time
