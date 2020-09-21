@@ -1,4 +1,4 @@
-Todo List App is a simple to use application which allows user to:
+Todo List App is a simple to use application which allows a user to:
 - Add new task.
 - Modify existing tasks.
 - Delete tasks.
