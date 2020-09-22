@@ -27,22 +27,22 @@ Our **todo-list-app** is an application using **MVC** architecture.
 By using MVC architecture our application works like Single Page Application (SPA) - that means the user can interact with todos without reloading the webpage.
 
 ***
-# Files and methods
+## Files and methods
 
-## .HTML FILES
+### .HTML FILES
 
 _**index.html**_ - Our application starting file (in other words - It is the application entry point.)  
 
 ***
 
-## .CSS FILES
+### .CSS FILES
 
 _**index.css**_ - Defines our application CSS styles  
 
 
 ***
 
-## .JS FILES
+### .JS FILES
 
 _**app.js**_ - Sets up a brand new Todo list.
 
